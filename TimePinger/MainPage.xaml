@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TimePinger.MainPage"
+             Title="TimePinger">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="10">
+            <Label Text="Zeitaufnahme" FontAttributes="Bold" FontSize="18" />
+            <Label Text="Beschreibe deine Aktivität und löse eine Erinnerung aus." />
+            <Entry x:Name="LogEntry" Placeholder="z.B. Pause beendet" />
+            <Button Text="Zeitaufnahme bestätigen" Clicked="OnConfirmLogClicked" />
+
+            <BoxView HeightRequest="1" Color="#CCCCCC" />
+
+            <Label Text="Kurzfristige Überbrückung" FontAttributes="Bold" FontSize="18" />
+            <Label Text="Gib an, wie lange keine Erinnerungen gesendet werden sollen." />
+            <Entry x:Name="PauseEntry" Placeholder="Dauer in Stunden (z.B. 2)" Keyboard="Numeric" />
+            <Button Text="Überbrückung starten" Clicked="OnStartPauseClicked" />
+
+            <Label x:Name="StatusLabel" Text="Bereit" FontAttributes="Italic" />
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
